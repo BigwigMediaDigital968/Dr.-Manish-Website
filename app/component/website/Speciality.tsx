@@ -350,7 +350,7 @@ export default function Speciality() {
               ref={sliderRef}
               onMouseEnter={stopAutoSlide}
               onMouseLeave={startAutoSlide}
-              className="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth scrollbar-hide pb-4 px-1"
+              className="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth scrollbar-hide pb-4 px-1 scroll-pl-1"
             >
               {filteredSpecialities.map((item) => {
                 const IconComponent = item.icon;

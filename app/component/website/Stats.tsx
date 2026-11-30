@@ -139,7 +139,7 @@ export default function Stats() {
             {/* Slider Container */}
             <div
               ref={sliderRef}
-              className="-mx-4 px-4 overflow-x-auto scrollbar-none snap-x snap-mandatory scroll-smooth"
+              className="-mx-4 px-4 scroll-pl-4 overflow-x-auto scrollbar-none snap-x snap-mandatory scroll-smooth"
             >
               <div className="flex gap-3 w-max pb-2">
                 {metrics.map((item) => {
