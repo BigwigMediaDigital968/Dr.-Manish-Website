@@ -91,7 +91,7 @@ export default function LungsTreatCta({
             <div className="lg:col-span-5 space-y-6 text-center lg:text-left flex flex-col justify-center h-full">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 self-center lg:self-start backdrop-blur-sm">
                 <Activity className="w-3.5 h-3.5 text-white animate-pulse" />
-                <span className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-100">
+                <span className="text-[11px] font-extrabold uppercase tracking-widest text-emerald-100">
                   Pulmonary Staging & Intervention
                 </span>
               </div>
@@ -115,7 +115,7 @@ export default function LungsTreatCta({
                   onClick={() => {
                     setIsBookModalOpen(true);
                   }}
-                  className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0c7dc2] hover:bg-slate-50 font-extrabold text-sm tracking-wide shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0a6aa6] hover:bg-slate-50 font-extrabold text-sm tracking-wide shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   Make Appointment <Calendar className="w-4.5 h-4.5" />
                 </button>
@@ -128,16 +128,16 @@ export default function LungsTreatCta({
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[280px] z-20 transition-all duration-300">
                 {activeAilment ? (
                   <div className="bg-slate-900/95 backdrop-blur-md p-3.5 rounded-2xl border border-white/20 shadow-xl text-center animate-fadeIn text-xs">
-                    <h4 className="font-bold text-[#1fa8e8] flex items-center justify-center gap-1.5">
+                    <h4 className="font-bold text-[#0a6aa6] flex items-center justify-center gap-1.5">
                       <AlertCircle className="w-3.5 h-3.5" />
                       {ailments.find((a) => a.id === activeAilment)?.label}
                     </h4>
-                    <p className="text-[10px] text-slate-300 mt-1 leading-relaxed">
+                    <p className="text-[11px] text-slate-300 mt-1 leading-relaxed">
                       {ailments.find((a) => a.id === activeAilment)?.details}
                     </p>
                   </div>
                 ) : (
-                  <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-xl text-center border border-white/10 text-[10px] uppercase font-bold tracking-wider text-emerald-100 animate-pulse">
+                  <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-xl text-center border border-white/10 text-[11px] uppercase font-bold tracking-wider text-emerald-100 animate-pulse">
                     Hover hotspots to explore lung disease staging
                   </div>
                 )}
@@ -282,7 +282,7 @@ export default function LungsTreatCta({
             <div className="lg:col-span-3 flex justify-center items-end relative h-full min-h-[320px] self-end mt-6 lg:mt-0">
               <div className="relative w-full max-w-[240px] aspect-[3/4] bg-white/10 border border-white/20 rounded-[32px] overflow-hidden backdrop-blur-sm shadow-xl p-5 flex flex-col justify-between group transition-all hover:border-white/40">
                 <div className="space-y-2">
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#6dbb45]/20 text-emerald-100 text-[10px] font-bold uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#6dbb45]/20 text-emerald-100 text-[11px] font-bold uppercase tracking-wider">
                     <Sparkles className="w-3 h-3 text-emerald-300 animate-spin" />{" "}
                     Specialist Led
                   </span>
@@ -312,7 +312,7 @@ export default function LungsTreatCta({
                     <h5 className="text-xs font-bold text-white">
                       Dr. Manish Aggarwal
                     </h5>
-                    <p className="text-[9px] text-white font-extrabold uppercase mt-0.5">
+                    <p className="text-[11px] text-white font-extrabold uppercase mt-0.5">
                       Principal Director
                     </p>
                   </div>

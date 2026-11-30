@@ -105,7 +105,7 @@ export default function BookAppointment() {
               </span>
             </h2>
 
-            <p className="mt-5 text-base leading-relaxed text-[#64748b] lg:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-[#475569] lg:text-lg">
               Breathe better, sleep well. Dr. Manish Aggarwal, pulmonologist & sleep specialists deliver
               world-class treatment, right here in Shalimar Bagh,
               Delhi.
@@ -134,11 +134,11 @@ export default function BookAppointment() {
                 <div key={s.label}>
                   <p
                     className="text-2xl font-extrabold tracking-tight"
-                    style={{ color: "var(--primary)" }}
+                    style={{ color: "var(--primary-dark)" }}
                   >
                     {s.value}
                   </p>
-                  <p className="mt-0.5 text-xs font-medium text-[#64748b]">
+                  <p className="mt-0.5 text-xs font-medium text-[#475569]">
                     {s.label}
                   </p>
                 </div>
@@ -156,7 +156,6 @@ export default function BookAppointment() {
                 src="/appointement-image.png"
                 alt="Dr. Manish Aggarwal"
                 fill
-                priority
                 sizes="(max-width:768px) 320px, (max-width:1024px) 380px, 500px"
                 className="object-contain object-bottom drop-shadow-2xl rounded-xl"
               />
@@ -173,7 +172,7 @@ export default function BookAppointment() {
                     <p className="text-xs font-bold text-slate-800">
                       Pulmonology
                     </p>
-                    <p className="text-[10px] text-slate-500">Advanced Care</p>
+                    <p className="text-[11px] text-slate-500">Advanced Care</p>
                   </div>
                 </div>
               </div>
@@ -190,7 +189,7 @@ export default function BookAppointment() {
                     <p className="text-xs font-bold text-slate-800">
                       Chronic Sleep
                     </p>
-                    <p className="text-[10px] text-slate-500">
+                    <p className="text-[11px] text-slate-500">
                       Advanced Treatment
                     </p>
                   </div>
@@ -219,7 +218,7 @@ export default function BookAppointment() {
                 ✓
               </div>
               <p className="font-semibold text-[#0f172a]">Request sent!</p>
-              <p className="text-sm text-[#64748b]">
+              <p className="text-sm text-[#475569]">
                 Our team will contact you shortly to confirm.
               </p>
             </div>
@@ -228,7 +227,7 @@ export default function BookAppointment() {
               <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
                 {/* Name */}
                 <div>
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Name
                   </label>
                   <input
@@ -243,7 +242,7 @@ export default function BookAppointment() {
 
                 {/* Phone */}
                 <div>
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Phone
                   </label>
                   <input
@@ -260,7 +259,7 @@ export default function BookAppointment() {
 
                 {/* Email */}
                 <div>
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Email
                   </label>
                   <input
@@ -276,7 +275,7 @@ export default function BookAppointment() {
 
                 {/* Date */}
                 {/* <div>
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Preferred Date
                   </label>
                   <input
@@ -290,7 +289,7 @@ export default function BookAppointment() {
 
                 {/* Time Slot */}
                 {/* <div>
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Time Slot
                   </label>
                   <select
@@ -307,7 +306,7 @@ export default function BookAppointment() {
 
                 {/* Treatment */}
                 {/* <div className="md:col-span-2 xl:col-span-2">
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Treatment
                   </label>
                   <select
@@ -329,7 +328,7 @@ export default function BookAppointment() {
 
                 {/* Message */}
                 <div className="md:col-span-2 xl:col-span-3">
-                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#64748b]">
+                  <label className="mb-1.5 block text-[11px] font-semibold uppercase tracking-widest text-[#475569]">
                     Symptoms / Message
                   </label>
                   <textarea

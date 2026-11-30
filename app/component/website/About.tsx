@@ -32,15 +32,17 @@ export default function About() {
           {/* Main Grid Layout from image_fe18cc.png */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             {/* ================= LEFT COLUMN ================= */}
-            <div
-              className="flex flex-col justify-between h-full space-y-12 lg:space-y-24 rounded-lg bg-cover bg-center p-10"
-              style={{
-                backgroundImage: "url('/about-image.png')",
-              }}
-            >
+            <div className="relative isolate overflow-hidden flex flex-col justify-between h-full space-y-12 lg:space-y-24 rounded-lg p-10">
+              <Image
+                src="/about-image.png"
+                alt=""
+                fill
+                sizes="(min-width: 1024px) 600px, 100vw"
+                className="object-cover object-center -z-10"
+              />
               {/* Catchy Left Heading */}
               <div className="space-y-6 text-center lg:text-left">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
                   <HeartHandshake className="w-3.5 h-3.5 animate-pulse" /> Our
                   Philosophy
                 </div>
@@ -55,9 +57,9 @@ export default function About() {
 
               {/* Bottom Part of Left Column (Pills & Tagline) */}
               <div className="space-y-6 text-center lg:text-left pt-6 border-t border-slate-100">
-                <h4 className="text-lg font-bold text-slate-800 leading-snug">
+                <h3 className="text-lg font-bold text-slate-800 leading-snug">
                   Caring for Your Lungs & Sleep, Right Here in Delhi.
-                </h4>
+                </h3>
 
                 {/* Capsule Hashtag Badges from image_fe18cc.png */}
                 <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
@@ -85,7 +87,7 @@ export default function About() {
             <div className="space-y-8">
               {/* Small Top Tag Label */}
               <div className="space-y-4">
-                <span className="text-xs font-bold tracking-widest text-slate-400 uppercase block">
+                <span className="text-xs font-bold tracking-widest text-slate-500 uppercase block">
                   About us
                 </span>
 
@@ -109,11 +111,11 @@ export default function About() {
                 {/* Contact Card Info Pane */}
                 <div className="sm:col-span-7 bg-[#6dbb45]/5 hover:bg-[#6dbb45]/10 border border-[#6dbb45]/15 p-6 rounded-[28px] flex flex-col justify-between transition-all duration-300 hover:shadow-lg hover:shadow-emerald-100/30">
                   <div className="space-y-2">
-                    <h5 className="text-sm font-bold text-[#4d8f2d] flex items-center gap-1.5">
+                    <h3 className="text-sm font-bold text-[#3d7a22] flex items-center gap-1.5">
                       <Sparkles className="w-4 h-4 animate-bounce" /> Delhi Lung
                       & Bronchoscopy Centre
-                    </h5>
-                    <p className="text-xs text-slate-500 font-medium leading-relaxed">
+                    </h3>
+                    <p className="text-xs text-slate-600 font-medium leading-relaxed">
                       Bringing advanced lung & sleep apnea diagnostics and treatment directly into your care journey with
                       accurate and compassionate respiratory care.
                     </p>
@@ -142,33 +144,37 @@ export default function About() {
                     <div className="flex items-center gap-3 pt-2">
                       <a
                         href="https://www.linkedin.com/in/dr-manish-aggarwal/"
+                        aria-label="Dr. Manish Aggarwal on LinkedIn"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-1.5 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-500 hover:text-[#0c7dc2] hover:shadow-md transition-all duration-300"
+                        className="p-2 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-600 hover:text-[#0c7dc2] hover:shadow-md transition-all duration-300"
                       >
                         <LiaLinkedin className="w-5 h-5" />
                       </a>
                       <a
                         href="https://www.instagram.com/dr_manish_aggarwal/"
+                        aria-label="Dr. Manish Aggarwal on Instagram"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-1.5 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-500 hover:text-pink-600 hover:shadow-md transition-all duration-300"
+                        className="p-2 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-600 hover:text-pink-600 hover:shadow-md transition-all duration-300"
                       >
                         <LiaInstagram className="w-3.5 h-3.5" />
                       </a>
                        <a
                         href="https://www.facebook.com/profile.php?id=61591562684744"
+                        aria-label="Dr. Manish Aggarwal on Facebook"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-1.5 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-500 hover:text-pink-600 hover:shadow-md transition-all duration-300"
+                        className="p-2 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-600 hover:text-pink-600 hover:shadow-md transition-all duration-300"
                       >
                         <LiaFacebook className="w-3.5 h-3.5" />
                       </a>
                       <a
                         href="https://youtube.com/@drmanishaggarwal?si=qFd6m6ekMf3sXBo-"
+                        aria-label="Dr. Manish Aggarwal on YouTube"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-1.5 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-500 hover:text-red-600 hover:shadow-md transition-all duration-300"
+                        className="p-2 rounded-lg bg-white shadow-sm border border-slate-100 text-slate-600 hover:text-red-600 hover:shadow-md transition-all duration-300"
                       >
                         <LiaYoutube className="w-5 h-5" />
                       </a>
@@ -179,7 +185,7 @@ export default function About() {
                 {/* Doctor Avatar Profile Card */}
                 <div className="sm:col-span-5 bg-gradient-to-tr from-[#1fa8e8]/5 to-sky-100/50 rounded-[28px] overflow-hidden border border-slate-150 p-4 flex flex-col items-center justify-center text-center hover:shadow-lg transition-all duration-300 group">
                   <div className="relative w-20 h-20 rounded-full bg-gradient-to-tr from-[#1fa8e8] to-[#6dbb45] p-0.5 shadow-md mb-3 group-hover:scale-105 transition-transform duration-300">
-                    <div className="w-full h-full rounded-full bg-sky-50 flex items-center justify-center text-[#1fa8e8]">
+                    <div className="w-full h-full rounded-full bg-sky-50 flex items-center justify-center text-[#0a6aa6]">
                       {/* Doctor Avatar representation */}
                       <Image
                         src="/dr-image.jpeg"
@@ -192,16 +198,16 @@ export default function About() {
                     <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white animate-pulse" />
                   </div>
 
-                  <h6 className="text-xs font-extrabold text-slate-800 leading-tight">
+                  <h3 className="text-xs font-extrabold text-slate-800 leading-tight">
                     Dr. M. Aggarwal
-                  </h6>
-                  <p className="text-[10px] text-slate-500 font-bold mt-0.5 uppercase tracking-wide">
+                  </h3>
+                  <p className="text-[11px] text-slate-600 font-bold mt-0.5 uppercase tracking-wide">
                     Principal Director, Department of Chest Disease and Interventional Pulmonology, Max Hospital
                   </p>
 
                   <button
                     onClick={() => setIsBookModalOpen(true)}
-                    className="mt-3 text-[16px] font-extrabold text-[#1fa8e8] flex items-center gap-0.5 hover:text-[#0c7dc2] transition-colors cursor-pointer"
+                    className="mt-3 text-[16px] font-extrabold text-[#0a6aa6] flex items-center gap-0.5 hover:text-[#0c7dc2] transition-colors cursor-pointer"
                   >
                     Consult{" "}
                     <ChevronRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />

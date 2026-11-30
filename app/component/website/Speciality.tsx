@@ -212,7 +212,7 @@ export default function Speciality() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-gradient-to-tr from-slate-50 via-slate-100/50 to-white p-8 md:p-12 rounded-[40px] border border-slate-100 shadow-xl shadow-sky-100/10">
             <div className="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4">
               <div className="relative w-36 h-36 rounded-full bg-gradient-to-tr from-[#1fa8e8] to-[#6dbb45] p-1 shadow-lg">
-                <div className="w-full h-full rounded-full bg-sky-50 flex items-center justify-center text-[#1fa8e8]">
+                <div className="w-full h-full rounded-full bg-sky-50 flex items-center justify-center text-[#0a6aa6]">
                   <Image
                     src="/dr-image.jpeg"
                     alt="Dr. Manish Aggarwal"
@@ -221,12 +221,12 @@ export default function Speciality() {
                     className="rounded-full object-cover"
                   />
                 </div>
-                <span className="absolute bottom-1.5 right-1.5 w-6 h-6 rounded-full bg-emerald-500 border-4 border-white flex items-center justify-center text-white text-[10px] font-bold">
+                <span className="absolute bottom-1.5 right-1.5 w-6 h-6 rounded-full bg-emerald-500 border-4 border-white flex items-center justify-center text-white text-[11px] font-bold">
                   ✓
                 </span>
               </div>
               <div>
-                <div className="inline-flex items-center gap-1.5 bg-[#1fa8e8]/10 text-[#0c7dc2] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2">
+                <div className="inline-flex items-center gap-1.5 bg-[#1fa8e8]/10 text-[#0a6aa6] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2">
                   <Sparkles className="w-3.5 h-3.5 animate-spin" /> Principal
                   Director
                 </div>
@@ -235,7 +235,7 @@ export default function Speciality() {
                   Dr. Manish Aggarwal
                 </h3>
 
-                <p className="text-sm font-bold text-[#6dbb45] mt-1">
+                <p className="text-sm font-bold text-[#3d7a22] mt-1">
                   Principal Director - Department of Chest Disease &
                   Interventional Pulmonologist, Max Hospital{" "}
                 </p>
@@ -279,7 +279,7 @@ export default function Speciality() {
               <div className="pl-2">
                 <Link
                   href="/about"
-                  className="text-md font-bold text-[#1fa8e8] hover:text-[#0c7dc2] flex items-center gap-1 mt-4"
+                  className="text-md font-bold text-[#0a6aa6] hover:text-[#0c7dc2] flex items-center gap-1 mt-4"
                 >
                   Know More
                   <ChevronRight className="w-4 h-4" />
@@ -296,7 +296,7 @@ export default function Speciality() {
             className="flex flex-col space-y-6 md:space-y-0 md:flex-row md:items-end md:justify-between border-b border-slate-100 pb-8"
           >
             <div className="space-y-3 max-w-2xl text-center md:text-left">
-              <h2 className="text-xs font-extrabold tracking-widest text-[#1fa8e8] uppercase">
+              <h2 className="text-xs font-extrabold tracking-widest text-[#0a6aa6] uppercase">
                 Clinical Services
               </h2>
               <h3 className="text-3xl md:text-4xl font-extrabold text-slate-950 tracking-tight leading-none">
@@ -328,14 +328,18 @@ export default function Speciality() {
           <div className="relative">
             {/* Desktop Navigation */}
             <button
+              type="button"
               onClick={() => scrollSlider("left")}
+              aria-label="Previous services"
               className="hidden lg:flex absolute left-[-28px] top-1/2 -translate-y-1/2 z-20 w-14 h-14 rounded-full bg-white shadow-xl border border-slate-200 items-center justify-center hover:scale-105 transition-all cursor-pointer"
             >
               <ChevronRight className="w-5 h-5 rotate-180 text-[#1fa8e8]" />
             </button>
 
             <button
+              type="button"
               onClick={() => scrollSlider("right")}
+              aria-label="Next services"
               className="hidden lg:flex absolute right-[-28px] top-1/2 -translate-y-1/2 z-20 w-14 h-14 rounded-full bg-white shadow-xl border border-slate-200 items-center justify-center hover:scale-105 transition-all cursor-pointer"
             >
               <ChevronRight className="w-5 h-5 text-[#1fa8e8]" />
@@ -363,12 +367,12 @@ export default function Speciality() {
                       <div>
                         {/* Icon + Badge */}
                         <div className="flex items-center justify-between mb-6">
-                          <div className="w-12 h-12 rounded-2xl bg-[#1fa8e8]/10 text-[#0c7dc2] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                          <div className="w-12 h-12 rounded-2xl bg-[#1fa8e8]/10 text-[#0a6aa6] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                             <IconComponent className="w-6 h-6" />
                           </div>
 
                           {item.badge && (
-                            <span className="text-[9px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded-full bg-[#6dbb45]/10 text-[#4d8f2d]">
+                            <span className="text-[11px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded-full bg-[#6dbb45]/10 text-[#3d7a22]">
                               {item.badge}
                             </span>
                           )}
@@ -388,7 +392,7 @@ export default function Speciality() {
                       {/* Footer */}
                       <button
                         onClick={() => router.push("#book-appointment")}
-                        className="text-xs font-bold text-[#1fa8e8] group-hover:text-[#0c7dc2] flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto self-start cursor-pointer"
+                        className="text-xs font-bold text-[#0a6aa6] group-hover:text-[#0c7dc2] flex items-center gap-1 group-hover:gap-1.5 transition-all mt-auto self-start cursor-pointer"
                       >
                         Schedule Appointment
                         <ChevronRight className="w-4 h-4" />
@@ -407,7 +411,7 @@ export default function Speciality() {
             <div className="absolute left-1/4 bottom-0 w-60 h-60 bg-emerald-300/10 rounded-full blur-2xl pointer-events-none" />
 
             <div className="space-y-4 max-w-xl text-center md:text-left relative z-10">
-              <div className="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 px-3.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
+              <div className="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">
                 <Calendar className="w-3.5 h-3.5 animate-pulse" /> Same Day
                 Appointments Available
               </div>
@@ -422,7 +426,7 @@ export default function Speciality() {
             <div className="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto relative z-10 flex-shrink-0">
               <button
                 onClick={() => setIsBookModalOpen(true)}
-                className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0c7dc2] hover:bg-slate-50 font-bold text-sm tracking-wide  flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-all cursor-pointer"
+                className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0a6aa6] hover:bg-slate-50 font-bold text-sm tracking-wide  flex items-center justify-center gap-2 shadow-lg active:scale-95 transition-all cursor-pointer"
               >
                 <Calendar className="w-4 h-4" />
                 Book Appointment Now

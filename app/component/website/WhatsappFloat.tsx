@@ -129,12 +129,12 @@ export default function WhatsappFloat() {
                   </h4>
                   <Sparkles className="w-3.5 h-3.5 text-emerald-300 animate-pulse" />
                 </div>
-                <p className="text-[10px] text-emerald-100 font-semibold uppercase tracking-wider">
+                <p className="text-[11px] text-emerald-100 font-semibold uppercase tracking-wider">
                   Delhi Lung & Bronchoscopy Center
                 </p>
                 <div className="flex items-center gap-1 mt-0.5">
                   <Clock className="w-3 h-3 text-emerald-200" />
-                  <span className="text-[9px] text-emerald-100 font-medium">
+                  <span className="text-[11px] text-emerald-100 font-medium">
                     Replies under 5 mins (Mon - Sat)
                   </span>
                 </div>
@@ -153,7 +153,7 @@ export default function WhatsappFloat() {
 
             {/* Quick Enquiry Options Selector Buttons */}
             <div className="space-y-2.5">
-              <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-1">
+              <span className="text-[11px] font-black uppercase text-slate-500 tracking-wider block mb-1">
                 Select Enquiry Topic
               </span>
 
@@ -174,7 +174,7 @@ export default function WhatsappFloat() {
                       <span className="text-slate-800 font-extrabold block truncate leading-tight">
                         {item.label}
                       </span>
-                      <span className="text-[10px] text-slate-400 font-medium truncate block mt-0.5">
+                      <span className="text-[11px] text-slate-500 font-medium truncate block mt-0.5">
                         Send pre-filled message
                       </span>
                     </div>
@@ -188,7 +188,7 @@ export default function WhatsappFloat() {
               onSubmit={handleCustomSubmit}
               className="space-y-2 pt-2 border-t border-slate-200/50"
             >
-              <label className="block text-[10px] font-black uppercase text-slate-400 tracking-wider">
+              <label className="block text-[11px] font-black uppercase text-slate-500 tracking-wider">
                 Or Write Your Own Query
               </label>
 
@@ -213,7 +213,7 @@ export default function WhatsappFloat() {
             </form>
 
             {/* Clinical Certification Stamp */}
-            <div className="flex items-center justify-center gap-1 text-[9px] text-slate-400 font-extrabold uppercase tracking-wider text-center">
+            <div className="flex items-center justify-center gap-1 text-[11px] text-slate-500 font-extrabold uppercase tracking-wider text-center">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#6dbb45]" /> Verified
               Patient Helpdesk
             </div>
@@ -257,7 +257,7 @@ export default function WhatsappFloat() {
         {showNotificationBadge && (
           <span className="absolute -top-1 -right-1 flex h-4.5 w-4.5">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-4.5 w-4.5 bg-red-500 text-white font-bold text-[9px] items-center justify-center">
+            <span className="relative inline-flex rounded-full h-4.5 w-4.5 bg-red-500 text-white font-bold text-[11px] items-center justify-center">
               1
             </span>
           </span>

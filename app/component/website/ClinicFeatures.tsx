@@ -96,7 +96,7 @@ export default function ClinicFeatures() {
             <div className="lg:col-span-8 space-y-8">
               {/* Pill & Title exactly matching image_8dc29f.jpg */}
               <div className="space-y-4 text-center sm:text-left">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-[10px] font-extrabold uppercase tracking-wider">
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-[11px] font-extrabold uppercase tracking-wider">
                   <Sparkles className="w-3.5 h-3.5" /> Departments
                 </div>
                 <h2 className="text-2xl sm:text-3.5xl font-extrabold text-slate-950 tracking-tight leading-tight">
@@ -154,7 +154,7 @@ export default function ClinicFeatures() {
                           {card.title}
                         </h3>
                         <p
-                          className={`text-[10px] font-medium leading-normal ${isActive ? "text-slate-300" : "text-slate-400"}`}
+                          className={`text-[11px] font-medium leading-normal ${isActive ? "text-slate-300" : "text-slate-400"}`}
                         >
                           {card.desc}
                         </p>
@@ -201,7 +201,7 @@ export default function ClinicFeatures() {
             {/* Informational Copy & CTA group */}
             <div className="flex-1 space-y-4 text-center sm:text-left">
               <div className="space-y-2">
-                <span className="text-[10px] font-extrabold uppercase text-[#1fa8e8] tracking-widest block">
+                <span className="text-[11px] font-extrabold uppercase text-[#0a6aa6] tracking-widest block">
                   Clinical Lab
                 </span>
                 <h3 className="text-xl font-bold text-slate-900 tracking-tight leading-none">
@@ -235,7 +235,7 @@ export default function ClinicFeatures() {
           <div className="lg:col-span-4 bg-[#6dbb45]/10 border border-[#6dbb45]/20 rounded-[36px] shadow-sm p-6 flex flex-col justify-between hover:shadow-md transition-all duration-300 relative group overflow-hidden">
             {/* Top Row: Info */}
             <div className="space-y-4">
-              <span className="text-[10px] font-black uppercase text-[#4d8f2d] tracking-widest block">
+              <span className="text-[11px] font-black uppercase text-[#3d7a22] tracking-widest block">
                 Parameters
               </span>
 
@@ -263,7 +263,7 @@ export default function ClinicFeatures() {
 
             {/* Bottom Row: Accent Link pointing inwards */}
             <div className="pt-4 flex items-center justify-between mt-6 border-t border-[#6dbb45]/20">
-              <span className="text-xs font-extrabold text-[#4d8f2d]">
+              <span className="text-xs font-extrabold text-[#3d7a22]">
                 All Laboratory Tests
               </span>
               <button

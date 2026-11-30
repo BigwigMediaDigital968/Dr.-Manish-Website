@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Serve AVIF first, WebP as fallback (much smaller than PNG/JPEG)
+    formats: ["image/avif", "image/webp"],
+    // Cache optimized images for 30 days
+    minimumCacheTTL: 2592000,
     remotePatterns: [
       {
         protocol: 'https',

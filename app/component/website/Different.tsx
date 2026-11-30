@@ -155,7 +155,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
            ========================================================== */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="text-start space-y-4 max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-extrabold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-extrabold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
               <Sparkles className="w-4 h-4 text-[#1fa8e8]" /> Global Benchmarks
             </div>
 
@@ -217,7 +217,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                   <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-[#1fa8e8] to-[#0c7dc2] text-white flex items-center justify-center shadow-md">
                     <Compass className="w-5.5 h-5.5" />
                   </div>
-                  <span className="text-[9px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-sky-50 text-[#0c7dc2]">
+                  <span className="text-[11px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-sky-50 text-[#0a6aa6]">
                     Procedure Suite
                   </span>
                 </div>
@@ -239,7 +239,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                     key={idx}
                     className="flex items-center gap-2 px-3 py-1.5 bg-slate-50 rounded-xl border border-slate-100 text-xs font-bold text-slate-700"
                   >
-                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0c7dc2] flex items-center justify-center shrink-0">
+                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0a6aa6] flex items-center justify-center shrink-0">
                       <Check className="w-2.5 h-2.5" />
                     </span>
                     <span>{item}</span>
@@ -259,7 +259,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                   <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-[#6dbb45] to-[#4d8f2d] text-white flex items-center justify-center shadow-md">
                     <Globe className="w-5.5 h-5.5" />
                   </div>
-                  <span className="text-[9px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-emerald-50 text-[#4d8f2d]">
+                  <span className="text-[11px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-emerald-50 text-[#3d7a22]">
                     INTERNATIONAL EXPERIENCE
                   </span>
                 </div>
@@ -281,7 +281,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                     key={idx}
                     className="flex items-center gap-2 px-3 py-1.5 bg-slate-50 rounded-xl border border-slate-100 text-xs font-bold text-slate-700"
                   >
-                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0c7dc2] flex items-center justify-center shrink-0">
+                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0a6aa6] flex items-center justify-center shrink-0">
                       <Check className="w-2.5 h-2.5" />
                     </span>
                     <span>{item}</span>
@@ -301,7 +301,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                   <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-[#2563eb] to-[#4338ca] text-white flex items-center justify-center shadow-md">
                     <Users className="w-5.5 h-5.5" />
                   </div>
-                  <span className="text-[9px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-blue-50 text-[#4338ca]">
+                  <span className="text-[11px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-blue-50 text-[#4338ca]">
                     GLOBAL AFFILIATIONS
                   </span>
                 </div>
@@ -323,7 +323,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                     key={idx}
                     className="flex items-center gap-2 px-3 py-1.5 bg-slate-50 rounded-xl border border-slate-100 text-xs font-bold text-slate-700"
                   >
-                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0c7dc2] flex items-center justify-center shrink-0">
+                    <span className="w-4 h-4 rounded-full bg-sky-100 text-[#0a6aa6] flex items-center justify-center shrink-0">
                       <Check className="w-2.5 h-2.5" />
                     </span>
                     <span>{item}</span>
@@ -343,7 +343,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
                   <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-violet-600 to-fuchsia-600 text-white flex items-center justify-center shadow-md">
                     <BookOpen className="w-5.5 h-5.5" />
                   </div>
-                  <span className="text-[9px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-violet-50 text-violet-700">
+                  <span className="text-[11px] font-black uppercase tracking-widest px-2.5 py-1 rounded-full bg-violet-50 text-violet-700">
                     RESEARCH & PUBLICATIONS
                   </span>
                 </div>
@@ -382,7 +382,7 @@ export default function Different({ onBookClick = () => { } }: DifferentProps) {
            SWIPE EXPLAINER / TOUCH INDICATOR
            ========================================================== */}
         <div className="text-center">
-          <p className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest animate-pulse flex md:hidden items-center justify-center gap-1.5">
+          <p className="text-[11px] sm:text-xs font-bold text-slate-500 uppercase tracking-widest animate-pulse flex md:hidden items-center justify-center gap-1.5">
             <ArrowLeftRight className="w-3.5 h-3.5 text-[#1fa8e8]" /> Swipe
             horizontally to explore details &bull; click items to scroll
           </p>

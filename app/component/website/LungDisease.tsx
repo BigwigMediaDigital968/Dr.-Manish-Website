@@ -219,7 +219,7 @@ export default function LungDisease() {
            ========================================================== */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-8 space-y-4 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-black uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/25">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-black uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/25">
               <Sparkles className="w-3.5 h-3.5 text-[#1fa8e8]" /> Complete Respiratory Care
             </div>
 
@@ -296,7 +296,7 @@ export default function LungDisease() {
                 </div>
 
                 {/* New Static Footer Link replacing the accordion structure */}
-                <div className="pt-5 mt-6 border-t border-slate-50 flex items-center justify-between text-xs font-bold text-slate-400">
+                <div className="pt-5 mt-6 border-t border-slate-50 flex items-center justify-between text-xs font-bold text-slate-500">
                   <span
                     className={`transition-colors duration-200 ${isHovered ? "text-[#0c7dc2]" : ""
                       }`}
@@ -345,7 +345,7 @@ export default function LungDisease() {
                 programs.
               </p>
 
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed font-medium">
+              <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-medium">
                 Our team is deeply committed to medical updates, helping train
                 the next cohort of chest physicians in diagnosing and managing
                 complex airway collapses and diagnostic node staging.
@@ -378,7 +378,7 @@ export default function LungDisease() {
                       <h3 className="font-extrabold text-sm sm:text-base text-white group-hover:text-sky-300 transition-colors duration-200">
                         {workshop.title}
                       </h3>
-                      <span className="text-[10px] font-extrabold text-emerald-400 tracking-wide uppercase shrink-0">
+                      <span className="text-[11px] font-extrabold text-emerald-400 tracking-wide uppercase shrink-0">
                         {workshop.stat}
                       </span>
                     </div>

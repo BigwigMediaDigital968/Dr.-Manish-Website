@@ -113,7 +113,7 @@ export default function Patients() {
           <div className="space-y-12">
             {/* Header */}
             <div className="text-center max-w-5xl mx-auto space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-black uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-black uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
                 <Sparkles className="w-3.5 h-3.5 text-[#1fa8e8]" /> Professional
                 Philosophy
               </div>
@@ -180,7 +180,7 @@ export default function Patients() {
                     </div>
 
                     {/* Micro validation check */}
-                    <div className="pt-4 border-t border-slate-50 mt-4 flex items-center gap-1.5 text-[10px] font-bold text-[#6dbb45]">
+                    <div className="pt-4 border-t border-slate-50 mt-4 flex items-center gap-1.5 text-[11px] font-bold text-[#3d7a22]">
                       <Check className="w-3.5 h-3.5 text-[#6dbb45]" />
                       <span>Clinic Standard Verified</span>
                     </div>
@@ -219,13 +219,13 @@ export default function Patients() {
                     <Award className="w-5.5 h-5.5" />
                   </div>
                   <div>
-                    <span className="text-[9px] uppercase font-bold tracking-widest text-slate-400 block leading-none">
+                    <span className="text-[11px] uppercase font-bold tracking-widest text-slate-500 block leading-none">
                       Government Honors
                     </span>
                     <p className="text-xs font-black text-slate-900 leading-none mt-1">
                       Corona Warrior Certificate
                     </p>
-                    <span className="text-[10px] text-[#6dbb45] font-extrabold block mt-0.5">
+                    <span className="text-[11px] text-[#3d7a22] font-extrabold block mt-0.5">
                       Pandemic Service Honor
                     </span>
                   </div>
@@ -270,7 +270,7 @@ export default function Patients() {
                     <span className="text-lg sm:text-2xl font-black text-white">
                       1,000+
                     </span>
-                    <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400 leading-none">
+                    <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500 leading-none">
                       Patients Helped
                     </p>
                   </div>
@@ -278,7 +278,7 @@ export default function Patients() {
                     <span className="text-lg sm:text-2xl font-black text-emerald-400">
                       Oxygen
                     </span>
-                    <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400 leading-none">
+                    <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500 leading-none">
                       Counselling & Aid
                     </p>
                   </div>
@@ -286,7 +286,7 @@ export default function Patients() {
                     <span className="text-lg sm:text-2xl font-black text-sky-400">
                       Recovery
                     </span>
-                    <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400 leading-none">
+                    <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500 leading-none">
                       Post-COVID Care
                     </p>
                   </div>
@@ -294,7 +294,7 @@ export default function Patients() {
                     <span className="text-lg sm:text-2xl font-black text-amber-400">
                       Govt. Honor
                     </span>
-                    <p className="text-[10px] font-bold uppercase tracking-wide text-slate-400 leading-none">
+                    <p className="text-[11px] font-bold uppercase tracking-wide text-slate-500 leading-none">
                       Warrior Certified
                     </p>
                   </div>
@@ -314,7 +314,7 @@ export default function Patients() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10 ">
               {/* Left Grid: Core Goal Narrative (7 Columns) */}
               <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-                <span className="inline-flex items-center gap-1.5 bg-[#6dbb45]/10 text-[#4d8f2d] px-3.5 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5 bg-[#6dbb45]/10 text-[#3d7a22] px-3.5 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider">
                   <Activity className="w-3.5 h-3.5" /> Our Mission & Goal
                 </span>
 
@@ -348,7 +348,7 @@ export default function Patients() {
               {/* Right Grid: Fast Booking Frame & CTA Action (5 Columns) */}
               <div className="lg:col-span-5 bg-white border border-slate-100 p-6 rounded-[32px] shadow-xl flex flex-col justify-between h-full space-y-6">
                 <div className="space-y-2 text-center lg:text-left">
-                  <span className="text-[9px] font-black uppercase text-slate-400 tracking-wider">
+                  <span className="text-[11px] font-black uppercase text-slate-500 tracking-wider">
                     Direct Reservation
                   </span>
                   <h4 className="text-lg font-black text-slate-900 leading-tight">
@@ -370,7 +370,7 @@ export default function Patients() {
                     Book Clinic Consultation <ArrowRight className="w-4 h-4" />
                   </button>
 
-                  <div className="flex items-center justify-center gap-2 text-[10px] text-slate-400 font-bold uppercase tracking-wider">
+                  <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold uppercase tracking-wider">
                     <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-ping" />
                     <span>OPD Scheduling Active Mon - Sat</span>
                   </div>

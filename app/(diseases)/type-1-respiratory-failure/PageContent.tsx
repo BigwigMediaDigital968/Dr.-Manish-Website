@@ -1,3 +1,4 @@
+import Image from "next/image";
 import BookAppointmentButton from "@/app/component/website/Buttons/BookAppointmentButton";
 import WhatsappButton from "@/app/component/website/Buttons/WhatsappButton";
 import FAQs from "@/app/component/website/FAQs";
@@ -236,8 +237,11 @@ export default function Type1RespiratoryFailurePage() {
           <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
             <div className="w-full lg:w-1/3 flex justify-center">
               <div className="relative p-2 bg-white rounded-2xl border border-slate-200 shadow-sm max-w-[260px] lg:max-w-full">
-                <img
+                <Image
                   src="/dr-image.jpeg"
+                  width={1066}
+                  height={1278}
+                  sizes="(min-width: 1024px) 400px, 260px"
                   alt="Dr. Manish Aggarwal - Type 1 Respiratory Failure Specialist"
                   className="rounded-xl object-cover aspect-[4/5] w-full"
                 />

@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { Star, Quote, Heart, Activity, User } from "lucide-react";
+import Image from "next/image";
 
 interface Testimonial {
   id: number;
@@ -98,11 +99,12 @@ export default function Testimonials() {
           {/* ================= LEFT SIDE: OVERLAY WITH WASH GRADIENT ================= */}
           <div className="relative lg:col-span-6 min-h-[300px] lg:min-h-full overflow-hidden flex items-center justify-center">
             {/* Background Medical Illustration / Consultation Image */}
-            <img
+            <Image
               src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80"
               alt="Lung Consultation"
-              className="absolute inset-0 w-full h-full object-cover"
-              loading="lazy"
+              fill
+              sizes="(min-width: 1024px) 600px, 100vw"
+              className="object-cover"
             />
 
             {/* Translucent Teal/Blue Wash Overlay precisely matching image_9db29b.png */}
@@ -128,14 +130,14 @@ export default function Testimonials() {
           <div className="lg:col-span-6 p-4 sm:p-8 md:p-12 lg:p-16 flex flex-col justify-center space-y-8 bg-white relative">
             {/* Section Header */}
             <div className="space-y-3 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
                 <Activity className="w-3.5 h-3.5 text-[#1fa8e8]" /> Patient
                 Feedback
               </div>
               <h2 className="text-4xl font-extrabold text-slate-900 tracking-tight">
                 Testimonials
               </h2>
-              <p className="text-slate-500 text-sm max-w-md">
+              <p className="text-slate-600 text-sm max-w-md">
                 Listen to the inspiring medical recovery journeys of patients
                 diagnosed and treated by our pulmonary team.
               </p>
@@ -173,10 +175,10 @@ export default function Testimonials() {
                           />
                         </div> */}
                         <div>
-                          <h4 className="text-sm font-black text-[#1fa8e8] tracking-wide leading-tight">
+                          <p className="text-sm font-black text-[#0a6aa6] tracking-wide leading-tight">
                             {item.name}
-                          </h4>
-                          {/* <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mt-0.5">
+                          </p>
+                          {/* <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mt-0.5">
                             {item.role}
                           </span> */}
                         </div>
@@ -198,18 +200,24 @@ export default function Testimonials() {
             </div>
 
             {/* Bottom Nav indicators precisely representing image_9db29b.png navigation dots */}
-            <div className="flex items-center justify-center lg:justify-start gap-2 pt-2">
+            <div className="flex items-center justify-center lg:justify-start gap-1 pt-2">
               {TESTIMONIALS_DATA.map((_, idx) => (
                 <button
                   key={idx}
+                  type="button"
                   onClick={() => handleDotClick(idx)}
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    currentIndex === idx
-                      ? "w-6 bg-gradient-to-r from-[#1fa8e8] to-[#6dbb45]"
-                      : "w-2 bg-slate-200 hover:bg-slate-300"
-                  }`}
+                  className="group/dot flex items-center justify-center min-w-6 h-6 px-1 cursor-pointer"
                   aria-label={`Show testimonial page ${idx + 1}`}
-                />
+                  aria-current={currentIndex === idx ? "true" : undefined}
+                >
+                  <span
+                    className={`block h-2 rounded-full transition-all duration-300 ${
+                      currentIndex === idx
+                        ? "w-6 bg-gradient-to-r from-[#1fa8e8] to-[#6dbb45]"
+                        : "w-2 bg-slate-300 group-hover/dot:bg-slate-400"
+                    }`}
+                  />
+                </button>
               ))}
             </div>
           </div>

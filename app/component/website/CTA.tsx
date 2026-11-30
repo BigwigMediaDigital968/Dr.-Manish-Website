@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import React from "react";
 import { ArrowRight, Activity, Calendar, Phone } from "lucide-react";
 import Popup from "./Popup";
@@ -22,7 +23,7 @@ export default function CTA() {
             <div className="lg:col-span-7 p-8 sm:p-12 lg:p-16 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 self-center lg:self-start backdrop-blur-sm">
                 <Activity className="w-3.5 h-3.5 text-white animate-pulse" />
-                <span className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-100">
+                <span className="text-[11px] font-extrabold uppercase tracking-widest text-emerald-100">
                   Specialized Lung & Sleep Treatment
                 </span>
               </div>
@@ -45,7 +46,7 @@ export default function CTA() {
               <div className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start pt-2">
                 <button
                   onClick={() => setIsBookModalOpen(true)}
-                  className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0c7dc2] hover:bg-slate-50 font-extrabold text-sm tracking-wide shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#0a6aa6] hover:bg-slate-50 font-extrabold text-sm tracking-wide shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                  <Calendar className="w-4.5 h-4.5" /> Book Appointment 
                 </button>
@@ -61,11 +62,12 @@ export default function CTA() {
 
             {/* ================= RIGHT COLUMN: HIGH-QUALITY PULMONARY IMAGE ================= */}
             <div className="lg:col-span-5 relative h-64 lg:h-full min-h-[320px] overflow-hidden shrink-0">
-              <img
+              <Image
                 src="/doc-image-3.jpeg"
                 alt="Pulmonology Consultation and Lung Care"
-                className="absolute inset-0 w-full h-full object-cover object-center"
-                loading="lazy"
+                fill
+                sizes="(min-width: 1024px) 520px, 100vw"
+                className="object-cover object-center"
               />
             </div>
           </div>

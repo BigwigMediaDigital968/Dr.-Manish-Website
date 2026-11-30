@@ -235,8 +235,8 @@ export default function SecondOpinionPopUpForm({ isOpen, onClose }: PopupProps) 
             {/* HIGH PRIORITY: Upload Reports (Moved to the Top) */}
             <div>
               <label className="block text-[11px] font-bold uppercase tracking-widest text-slate-600 mb-2">
-                1. Upload Medical Case Records <span className="text-[#0c7dc2] font-semibold">*</span>
-                <span className="font-normal text-red-400 block text-[10px] mt-0.5 pl-2">
+                1. Upload Medical Case Records <span className="text-[#0a6aa6] font-semibold">*</span>
+                <span className="font-normal text-red-400 block text-[11px] mt-0.5 pl-2">
                   Upload 1 Image OR a single multi-page PDF (Max 10 MB)
                 </span>
               </label>
@@ -294,7 +294,7 @@ export default function SecondOpinionPopUpForm({ isOpen, onClose }: PopupProps) 
                     <span className="text-xs font-semibold text-slate-700 truncate">
                       {fileName}
                     </span>
-                    <span className="text-[9px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">
+                    <span className="text-[11px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">
                       {fileName.split('.').pop()}
                     </span>
                   </div>
@@ -494,7 +494,7 @@ export default function SecondOpinionPopUpForm({ isOpen, onClose }: PopupProps) 
                       <span className={`text-[11px] font-bold ${active ? "text-[#0c7dc2]" : "text-slate-700"}`}>
                         {slot.label}
                       </span>
-                      <span className="text-[10px] text-slate-600 leading-tight">
+                      <span className="text-[11px] text-slate-600 leading-tight">
                         {slot.time}
                       </span>
                     </button>

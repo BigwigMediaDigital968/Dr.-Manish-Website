@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import {
   MapPin,
   CheckCircle2,
@@ -128,12 +129,13 @@ export default function AboutManish() {
               {/* Elegant Doctor Profile Frame */}
               <div className="relative w-full max-w-[420px] aspect-[4/5] bg-slate-100 rounded-[40px] overflow-hidden border-4 border-white shadow-2xl group mx-auto">
                 {!imgError ? (
-                  <img
+                  <Image
                     src="/dr-image.jpeg"
                     alt="Dr. Manish Aggarwal"
+                    fill
+                    sizes="(min-width: 640px) 420px, 90vw"
                     onError={() => setImgError(true)}
-                    className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                    loading="lazy"
+                    className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   />
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-tr from-[#1fa8e8]/10 via-[#0c7dc2]/5 to-[#6dbb45]/10 flex flex-col items-center justify-center p-8 text-center text-slate-500">

@@ -231,7 +231,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
             {/* Name + Phone */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                   Full name
                 </label>
                 <input
@@ -249,7 +249,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                 />
               </div>
               <div>
-                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                   Phone number
                 </label>
                 <input
@@ -270,7 +270,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             {/* Service Selection */}
             {/* <div className="hidden">
-              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                 Select treatment
               </label>
               <div
@@ -312,7 +312,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             <div className="grid grid-cols-1 gap-4">
               <div>
-                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                   Email
                 </label>
                 <input
@@ -330,7 +330,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                 />
               </div>
               {/* <div className="" ref={dropdownRef}>
-                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+                <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                   Select treatment
                 </label>
 
@@ -353,7 +353,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                           </span>
                         </>
                       ) : (
-                        <span className="text-xs text-slate-400 font-medium">Choose a treatment...</span>
+                        <span className="text-xs text-slate-500 font-medium">Choose a treatment...</span>
                       )}
                     </div>
 
@@ -401,7 +401,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             {/* Date */}
             {/* <div>
-              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                 Appointment date
               </label>
               <div className="relative">
@@ -423,7 +423,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             {/* Time Slots */}
             {/* <div>
-              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                 Preferred time
               </label>
               <div className="grid grid-cols-3 gap-2">
@@ -456,7 +456,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                       >
                         {slot.label}
                       </span>
-                      <span className="text-[10px] text-slate-400 leading-tight text-center">
+                      <span className="text-[11px] text-slate-500 leading-tight text-center">
                         {slot.time}
                       </span>
                     </button>
@@ -467,9 +467,9 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             {/* Upload Reports */}
             <div>
-              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                 Upload Previous Reports
-                <span className="normal-case tracking-normal font-normal text-slate-400">
+                <span className="normal-case tracking-normal font-normal text-slate-500">
                   {" "}
                   (optional)
                 </span>
@@ -491,7 +491,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                     Click to upload reports
                   </h4>
 
-                  <p className="mt-1 text-xs text-slate-400 text-center">
+                  <p className="mt-1 text-xs text-slate-500 text-center">
                     PDF, JPG, PNG
                     <br />
                     Maximum 10 MB
@@ -540,7 +540,7 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
                         image: "",
                       });
                     }}
-                    className="text-slate-400 hover:text-red-500 transition-colors"
+                    className="text-slate-500 hover:text-red-500 transition-colors"
                   >
                     <X className="w-4 h-4" />
                   </button>
@@ -550,9 +550,9 @@ export default function Popup({ isOpen, onClose }: PopupProps) {
 
             {/* Notes */}
             <div>
-              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-400 mb-2">
+              <label className="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mb-2">
                 Symptoms / message{" "}
-                <span className="normal-case tracking-normal font-normal text-slate-400">
+                <span className="normal-case tracking-normal font-normal text-slate-500">
                   (optional)
                 </span>
               </label>

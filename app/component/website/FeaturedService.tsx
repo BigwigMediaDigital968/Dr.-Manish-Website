@@ -158,7 +158,7 @@ export default function FeaturedService() {
         {/* --- SECTION HEADER --- */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="text-center md:text-left space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
               <Sparkles className="w-3.5 h-3.5 animate-pulse" /> Clinic
               Highlights
             </div>
@@ -235,7 +235,7 @@ export default function FeaturedService() {
                           loading="lazy"
                         />
                         {/* Clinical Tag Overlay */}
-                        <span className="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-sm text-[10px] font-extrabold text-[#0c7dc2] uppercase tracking-wider shadow-sm">
+                        <span className="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-sm text-[11px] font-extrabold text-[#0a6aa6] uppercase tracking-wider shadow-sm">
                           {service.tag}
                         </span>
                       </div>
@@ -245,7 +245,7 @@ export default function FeaturedService() {
                         <h3 className="text-xl font-bold text-slate-900 group-hover:text-[#1fa8e8] transition-colors leading-snug">
                           {service.title}
                         </h3>
-                        <div className="p-2 rounded-xl bg-slate-50 text-slate-400 group-hover:bg-[#1fa8e8]/10 group-hover:text-[#1fa8e8] transition-colors shrink-0">
+                        <div className="p-2 rounded-xl bg-slate-50 text-slate-500 group-hover:bg-[#1fa8e8]/10 group-hover:text-[#1fa8e8] transition-colors shrink-0">
                           <ServiceIcon className="w-4 h-4" />
                         </div>
                       </div>

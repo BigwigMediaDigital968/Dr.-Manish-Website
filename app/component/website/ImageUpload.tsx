@@ -76,7 +76,7 @@ export default function MultiImageUpload() {
         </div>
       )}
 
-      <p className="text-xs text-slate-400">
+      <p className="text-xs text-slate-500">
         {previews.length} image(s) selected
       </p>
     </div>

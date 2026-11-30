@@ -370,8 +370,8 @@ export default function Navbar() {
                   src="/logo-new.png"
                   alt="Dr Manish Aggarwal Clinic Logo"
                   width={350}
-                  height={80}
-                  priority
+                  height={94}
+                  sizes="240px"
                   className="h-12 w-auto sm:h-16 md:h-16 object-contain transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
@@ -522,7 +522,7 @@ export default function Navbar() {
             <div className="flex items-center md:hidden gap-2.5">
               <button
                 onClick={() => setIsBookModalOpen(true)}
-                className="p-2.5 rounded-full bg-[#1fa8e8]/10 text-[#1fa8e8] hover:bg-[#1fa8e8]/20 transition-all active:scale-95 cursor-pointer"
+                className="p-2.5 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] hover:bg-[#1fa8e8]/20 transition-all active:scale-95 cursor-pointer"
                 aria-label="Direct appointment request"
               >
                 <Calendar className="w-4.5 h-4.5" />
@@ -595,7 +595,7 @@ export default function Navbar() {
                               >
                                 {/* Accordion Header (Toggles display on click natively) */}
                                 <summary className="flex items-center justify-between list-none cursor-pointer outline-none select-none px-3 pt-1 pb-1.5 border-l-2 border-[#1fa8e8]/40 ml-1">
-                                  <span className="text-xs font-bold tracking-wider text-slate-400 uppercase">
+                                  <span className="text-xs font-bold tracking-wider text-slate-500 uppercase">
                                     {category.title}
                                   </span>
                                   {/* Optional: Animated Indicator Arrow */}

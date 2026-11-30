@@ -188,7 +188,7 @@ export default function Footer() {
               className="animate-[footerFadeUp_0.6s_ease_both] text-center flex flex-col items-center"
               style={{ animationDelay: "300ms" }}
             >
-              <h3 className="text-sm font-bold uppercase tracking-widest text-[#0c7dc2]">
+              <h3 className="text-sm font-bold uppercase tracking-widest text-[#0a6aa6]">
                 MEET THE DOC
               </h3>
 
@@ -206,9 +206,12 @@ export default function Footer() {
                     className="relative overflow-hidden rounded-xl border-2 border-[#1fa8e8]/20"
                     style={{ width: "160px" }}
                   >
-                    <img
-                      src="/dr-image.jpeg" // Replace with your image
+                    <Image
+                      src="/dr-image.jpeg"
                       alt="Dr Manish Aggarwal"
+                      width={1066}
+                      height={1278}
+                      sizes="160px"
                       className="h-full w-full object-cover"
                     />
                   </div>
@@ -226,7 +229,7 @@ export default function Footer() {
                       Pulmonology, Max Hospital
                     </p>
 
-                    <div className="mt-2 inline-flex items-center rounded-full bg-[#1fa8e8]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0c7dc2]">
+                    <div className="mt-2 inline-flex items-center rounded-full bg-[#1fa8e8]/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#0a6aa6]">
                       24+ Years Experience
                     </div>
                   </div>
@@ -274,7 +277,7 @@ export default function Footer() {
                     key={label}
                     href={href}
                     aria-label={label}
-                    className="group flex h-8 w-8 items-center justify-center rounded-full border border-white/40 bg-white/30 text-[#0c7dc2] backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:border-[#1fa8e8] hover:bg-[#1fa8e8] hover:text-white hover:shadow-md"
+                    className="group flex h-8 w-8 items-center justify-center rounded-full border border-white/40 bg-white/30 text-[#0a6aa6] backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:border-[#1fa8e8] hover:bg-[#1fa8e8] hover:text-white hover:shadow-md"
                   >
                     <Icon className="h-3.5 w-3.5" />
                   </a>
@@ -322,7 +325,7 @@ function NavColumn({
       className="animate-[footerFadeUp_0.6s_ease_both]"
       style={{ animationDelay: `${delay}ms` }}
     >
-      <h3 className="text-sm font-bold uppercase tracking-widest text-[#0c7dc2]">
+      <h3 className="text-sm font-bold uppercase tracking-widest text-[#0a6aa6]">
         {title}
       </h3>
       <div
@@ -353,7 +356,7 @@ function NavColumn({
                 {label}
                 {active && (
                   <span
-                    className="ml-auto rounded-full px-2 py-0.5 text-[10px] font-bold text-white"
+                    className="ml-auto rounded-full px-2 py-0.5 text-[11px] font-bold text-white"
                     style={{
                       background: "linear-gradient(90deg,#1fa8e8,#6dbb45)",
                     }}

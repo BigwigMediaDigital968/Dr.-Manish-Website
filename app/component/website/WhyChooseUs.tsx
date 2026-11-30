@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import {
   Sparkles,
   Stethoscope,
@@ -26,7 +27,7 @@ export default function WhyChooseUs() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Core Introductions (7 Columns) */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/20">
               <Sparkles className="w-4 h-4 text-[#1fa8e8]" /> Why Choose Us
             </div>
 
@@ -55,28 +56,29 @@ export default function WhyChooseUs() {
           <div className="lg:col-span-5 relative flex items-center justify-center">
             {/* Visual Frame Block */}
             <div className="relative w-full max-w-[360px] aspect-[4/5] bg-white rounded-[40px] shadow-2xl border-4 border-white overflow-hidden group">
-              <img
+              <Image
                 src="/doc-image-1.jpeg"
                 alt="Dr. Manish Aggarwal"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                loading="lazy"
+                fill
+                sizes="360px"
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent pointer-events-none" />
             </div>
 
             {/* Floating Doctor Signature Stamp Bubble */}
             <div className="absolute -bottom-5 -right-2 sm:-right-6 bg-white rounded-2xl shadow-2xl border border-slate-100 p-4 flex items-center gap-3 animate-subtle-bounce">
-              <div className="w-10 h-10 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] flex items-center justify-center shrink-0">
                 <Stethoscope className="w-5 h-5" />
               </div>
               <div>
-                <span className="text-[9px] uppercase font-bold tracking-wider text-slate-400 block">
+                <span className="text-[11px] uppercase font-bold tracking-wider text-slate-500 block">
                   Advanced Pulmonary & Sleep Disorder <br /> Treatment
                 </span>
                 <p className="text-xs font-black text-slate-800 leading-none">
                   Dr. Manish Aggarwal
                 </p>
-                <span className="text-[10px] text-[#6dbb45] font-bold">
+                <span className="text-[11px] text-[#3d7a22] font-bold">
                   Delhi, India
                 </span>
               </div>

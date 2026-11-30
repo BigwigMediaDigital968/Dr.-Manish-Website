@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import React from "react";
 import {
   MapPin,
@@ -56,7 +57,7 @@ export default function AppointmentProcess({
           {/* ================= LEFT COLUMN: PERSUASIVE CONTENT & QUICK CONTACTS ================= */}
           <div className="lg:col-span-4 flex flex-col justify-between h-full space-y-8 text-center sm:text-left">
             <div className="space-y-5">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
                 <Sparkles className="w-3.5 h-3.5 animate-pulse" /> Patient
                 Journey
               </div>
@@ -82,9 +83,9 @@ export default function AppointmentProcess({
                   </div>
 
                   <div>
-                    <h4 className="text-xs font-black text-slate-900 uppercase tracking-wide">
+                    <h3 className="text-xs font-black text-slate-900 uppercase tracking-wide">
                       Our Location
-                    </h4>
+                    </h3>
                     <p className="text-[11px] text-slate-500 font-medium mt-1">
                       BM 2, opposite Prabhu Dayal Public School,<br /> Shalimar Bagh, Delhi, 110034
                     </p>
@@ -98,9 +99,9 @@ export default function AppointmentProcess({
                   </div>
 
                   <div>
-                    <h4 className="text-xs font-black text-slate-900 uppercase tracking-wide">
+                    <h3 className="text-xs font-black text-slate-900 uppercase tracking-wide">
                       Our Email
-                    </h4>
+                    </h3>
                     <a
                       href="mailto:Aggarmanish@gmail.com"
                       className="text-[11px] text-slate-500 hover:text-[#1fa8e8] font-medium mt-1 block"
@@ -117,9 +118,9 @@ export default function AppointmentProcess({
                   </div>
 
                   <div>
-                    <h4 className="text-xs font-black text-slate-900 uppercase tracking-wide">
+                    <h3 className="text-xs font-black text-slate-900 uppercase tracking-wide">
                       Call Us
-                    </h4>
+                    </h3>
                     <a
                       href="tel:+919899554095"
                       className="text-[11px] text-slate-500 hover:text-[#1fa8e8] font-medium mt-1 block"
@@ -132,7 +133,7 @@ export default function AppointmentProcess({
 
             {/* Sub-text and Main CTA Button */}
             <div className="space-y-4 pt-2">
-              <p className="text-xs text-slate-400 font-medium max-w-xs mx-auto sm:mx-0">
+              <p className="text-xs text-slate-500 font-medium max-w-xs mx-auto sm:mx-0">
                 Need urgent assistance? Connect with Dr. Manish Aggarwal's
                 medical helpdesk.
               </p>
@@ -150,11 +151,12 @@ export default function AppointmentProcess({
           <div className="lg:col-span-4 flex items-center justify-center">
             {/* Aspect Ratio matched precisely to image_9cb3d8.jpg */}
             <div className="relative w-full max-w-[340px] aspect-[3/4] rounded-[40px] overflow-hidden shadow-2xl border-4 border-slate-50/50 group">
-              <img
+              <Image
                 src="/doc-image-2.jpeg"
                 alt="Doctor consulting respiratory patient"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                loading="lazy"
+                fill
+                sizes="340px"
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
               {/* Soft overlay vignette */}
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />

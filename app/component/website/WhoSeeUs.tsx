@@ -102,8 +102,8 @@ export default function WhoSeeUs() {
       <div className="max-w-7xl mx-auto space-y-16 relative z-10">
         {/* --- HEADER BLOCK --- */}
         <div className="text-center space-y-4 max-w-5xl mx-auto px-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/25">
-            <AlertTriangle className="w-3.5 h-3.5 animate-pulse text-[#0c7dc2]" />{" "}
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider backdrop-blur-sm border border-[#1fa8e8]/25">
+            <AlertTriangle className="w-3.5 h-3.5 animate-pulse text-[#0a6aa6]" />{" "}
             Who should see us?
           </div>
 
@@ -132,7 +132,7 @@ export default function WhoSeeUs() {
 
               {/* Bottom Info Floating Card */}
               <div className="absolute bottom-5 left-5 right-5 bg-white/90 backdrop-blur-md p-4 rounded-3xl border border-white/20 shadow-lg space-y-1.5 z-10">
-                <span className="text-[9px] font-black uppercase text-[#6dbb45] tracking-widest block">
+                <span className="text-[11px] font-black uppercase text-[#3d7a22] tracking-widest block">
                   Clinical Advice
                 </span>
                 <p className="text-xs font-bold text-slate-800 leading-snug">
@@ -153,7 +153,7 @@ export default function WhoSeeUs() {
                   <span className="p-1.5 rounded-lg bg-white/20 flex items-center justify-center">
                     <Sparkles className="w-4 h-4 text-emerald-300" />
                   </span>
-                  <span className="text-[10px] font-black uppercase tracking-wider text-emerald-100">
+                  <span className="text-[11px] font-black uppercase tracking-wider text-emerald-100">
                     Direct Booking
                   </span>
                 </div>
@@ -170,7 +170,7 @@ export default function WhoSeeUs() {
                 <div className="flex flex-col sm:flex-row items-center gap-3 pt-2">
                   <button
                   onClick={openModal}
-                    className="w-full sm:w-auto px-6 text-center py-3 rounded-xl bg-white text-[#0c7dc2] hover:bg-[#6dbb45] hover:text-white font-black text-xs uppercase tracking-wide shadow-md active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="w-full sm:w-auto px-6 text-center py-3 rounded-xl bg-white text-[#0a6aa6] hover:bg-[#6dbb45] hover:text-white font-black text-xs uppercase tracking-wide shadow-md active:scale-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     <Clock className="w-3.5 h-3.5" />
                     Book Diagnosis
@@ -189,7 +189,7 @@ export default function WhoSeeUs() {
           {/* ================= RIGHT COLUMN: INTERACTIVE SCENARIOS GRID ================= */}
           <div className="lg:col-span-7 space-y-4">
             <div className="text-left mb-6 px-1">
-              <span className="text-xs font-black uppercase text-[#1fa8e8] tracking-widest block">
+              <span className="text-xs font-black uppercase text-[#0a6aa6] tracking-widest block">
                 Clinical Check
               </span>
               <h3 className="text-xl sm:text-2xl font-black text-slate-800 tracking-tight mt-1">
@@ -226,7 +226,7 @@ export default function WhoSeeUs() {
                           >
                             {item.title}
                           </h4>
-                          <p className="text-[11px] text-slate-400 font-bold mt-0.5">
+                          <p className="text-[11px] text-slate-500 font-bold mt-0.5">
                             {item.short}
                           </p>
                         </div>
@@ -234,7 +234,7 @@ export default function WhoSeeUs() {
 
                       {/* Dropdown / Selection Indicator badge */}
                       <div className="flex items-center gap-2">
-                        <span className="text-[9px] font-black uppercase tracking-widest px-2.5 py-1 rounded-md bg-slate-50 text-slate-400 font-sans hidden sm:inline-block">
+                        <span className="text-[11px] font-black uppercase tracking-widest px-2.5 py-1 rounded-md bg-slate-50 text-slate-500 font-sans hidden sm:inline-block">
                           {item.badge}
                         </span>
                         <span
@@ -260,7 +260,7 @@ export default function WhoSeeUs() {
                       <p className="text-xs sm:text-sm text-slate-500 leading-relaxed font-semibold">
                         {item.desc}
                       </p>
-                      <div className="flex items-center gap-2 mt-4 text-[10px] font-black uppercase tracking-wider text-[#6dbb45]">
+                      <div className="flex items-center gap-2 mt-4 text-[11px] font-black uppercase tracking-wider text-[#3d7a22]">
                         <CheckCircle2 className="w-3.5 h-3.5" />
                         <span>
                           Recommended action: {item.action}
@@ -272,7 +272,7 @@ export default function WhoSeeUs() {
               })}
             </div>
 
-            <p className="text-center text-[11px] text-slate-400 font-bold uppercase tracking-widest animate-pulse pt-2">
+            <p className="text-center text-[11px] text-slate-500 font-bold uppercase tracking-widest animate-pulse pt-2">
               Click symptoms above to view detailed clinical recommendations from the best pulmonologist in Delhi.
             </p>
           </div>

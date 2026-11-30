@@ -49,9 +49,9 @@ export default function RootLayout({
         {/* Google Analytics Script */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-X5ZSZ2MEY3"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="google-analytics" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="lazyOnload">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -62,7 +62,7 @@ export default function RootLayout({
         </Script>
 
         {/* <!-- Clarity tracking code for https://drmanishaggarwal.com/ --> */}
-        <Script>
+        <Script id="ms-clarity" strategy="lazyOnload">
           {`
           (function(c,l,a,r,i,t,y){
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };

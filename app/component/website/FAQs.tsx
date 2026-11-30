@@ -32,7 +32,7 @@ export default function FAQs({ title = "Frequently Asked Questions", description
       <div className="max-w-5xl mx-auto space-y-12">
         {/* --- HEADER BLOCK --- */}
         <div className="text-center space-y-4 max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
             <HelpCircle className="w-3.5 h-3.5" /> Find your Query here
           </div>
 
@@ -114,7 +114,7 @@ export default function FAQs({ title = "Frequently Asked Questions", description
             })
           ) : (
             <div className="text-center py-12 bg-white rounded-3xl border border-slate-100 shadow-inner">
-              <p className="text-slate-400 text-sm font-semibold">
+              <p className="text-slate-500 text-sm font-semibold">
                 No questions found matching this filter.
               </p>
             </div>
@@ -124,10 +124,10 @@ export default function FAQs({ title = "Frequently Asked Questions", description
         {/* --- QUICK CONTACT HELPDESK EMBED --- */}
         <div className="bg-gradient-to-r from-[#1fa8e8]/5 to-[#6dbb45]/5 rounded-3xl p-6 border border-[#1fa8e8]/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="space-y-1">
-            <h4 className="text-sm font-extrabold text-slate-800 flex items-center justify-center sm:justify-start gap-1.5">
+            <h3 className="text-sm font-extrabold text-slate-800 flex items-center justify-center sm:justify-start gap-1.5">
               <Sparkles className="w-4 h-4 text-[#1fa8e8] animate-pulse" />{" "}
               Still have questions?
-            </h4>
+            </h3>
             <p className="text-xs text-slate-500 font-medium">
               We are available to answer queries, schedule urgent EBUS sessions
               or arrange Sleep diagnostic devices.
@@ -135,7 +135,7 @@ export default function FAQs({ title = "Frequently Asked Questions", description
           </div>
           <a
             href="/contact"
-            className="px-5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-[#1fa8e8]/40 hover:bg-slate-50 text-xs font-bold text-[#0c7dc2] tracking-wide flex items-center gap-1.5 shrink-0 transition-all shadow-sm"
+            className="px-5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-[#1fa8e8]/40 hover:bg-slate-50 text-xs font-bold text-[#0a6aa6] tracking-wide flex items-center gap-1.5 shrink-0 transition-all shadow-sm"
           >
             <MessageCircle className="w-4 h-4 text-[#1fa8e8]" /> Contact
             Clinic Desk

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { ArrowRight, Activity } from "lucide-react";
 import Link from "next/link";
 
@@ -65,11 +66,15 @@ export default function AboutHero({
           <div className="absolute bottom-10 right-1/2 translate-x-1/2 lg:translate-x-0 lg:right-4 w-72 h-72 sm:w-96 sm:h-96 bg-white/5 border border-white/10 rounded-full blur-3xl pointer-events-none -z-10" />
 
           {/* Clinician Cutout Frame pointing inwards exactly resembling image_598ec4.jpg */}
-          <img
+          <Image
             src="/dr-image.jpeg"
+            width={1066}
+            height={1278}
+            sizes="(min-width: 1024px) 460px, 270px"
+            preload
+            fetchPriority="high"
             alt="Male Chest Physician Delhi"
             className="relative object-cover object-top h-[320px] lg:h-[550px] w-auto rounded-2xl drop-shadow-[0_20px_50px_rgba(0,0,0,0.3)] shrink-0 z-10"
-            loading="lazy"
           />
         </div>
       </div>

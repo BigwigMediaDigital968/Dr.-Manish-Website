@@ -1,21 +1,23 @@
-"use client";
-
-import { useModal } from "@/app/Contexts/ModalContext";
-import {ArrowRight, Activity, ShieldCheck} from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, Activity, ShieldCheck } from "lucide-react";
+import OpenModalButton from "./OpenModalButton";
 
 export default function HomeHero() {
-  const { openModal } = useModal();
   return (
     <section
       id="home"
-      className="relative min-h-screen pt-32 pb-20 md:pt-40 md:pb-32 flex items-center overflow-hidden animate-fadeInUp animation-delay-500"
-      style={{
-        backgroundImage: "url('/home-hero.png')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}
+      className="relative min-h-screen pt-32 pb-20 md:pt-40 md:pb-32 flex items-center overflow-hidden"
     >
+      {/* Background image (LCP) — optimized, preloaded, served as AVIF/WebP */}
+      <Image
+        src="/home-hero.png"
+        alt=""
+        fill
+        preload
+        fetchPriority="high"
+        sizes="100vw"
+        className="object-cover object-center"
+      />
       {/* Dark + Brand Overlay */}
       <div className="absolute inset-0 bg-linear-to-r from-white via-white/55 to-sky-50/5 z-0" />
 
@@ -25,7 +27,7 @@ export default function HomeHero() {
           {/* Tagline / Subtitle Badge */}
           <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#1fa8e8]/10 to-[#6dbb45]/10 border border-[#1fa8e8]/20 px-4 py-2 rounded-full self-center lg:self-start shadow-sm transition-all duration-300 hover:border-[#1fa8e8]/40">
             <Activity className="w-4 h-4 text-[#1fa8e8] animate-pulse" />
-            <span className="text-xs font-bold text-[#0c7dc2] tracking-wider uppercase">
+            <span className="text-xs font-bold text-[#0a6aa6] tracking-wider uppercase">
               Advanced Lung & Sleep Treatment
             </span>
           </div>
@@ -49,13 +51,12 @@ export default function HomeHero() {
 
           {/* Core Interactive Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
-            <button
-              onClick={openModal}
+            <OpenModalButton
               className="group cursor-pointer inline-flex items-center justify-center px-8 py-4 rounded-full bg-gradient-to-r from-[#1fa8e8] to-[#6dbb45] text-white font-semibold shadow-brand hover:scale-105 transition-all duration-300"
             >
               Book Appointment
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </button>
+            </OpenModalButton>
 
             <a
               href="/services"
@@ -75,16 +76,19 @@ export default function HomeHero() {
             {/* Doctor Image */}
             <div className="relative p-5">
               <div className="overflow-hidden rounded-[28px] aspect-[4/5] sm:aspect-[4/3] bg-slate-100">
-                <img
+                <Image
                   src="/dr-image.jpeg"
                   alt="Dr. Manish Aggarwal"
+                  width={1066}
+                  height={1278}
+                  sizes="(min-width: 1024px) 440px, (min-width: 640px) 480px, 92vw"
                   className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
               {/* Experience Badge */}
               <div className="absolute bottom-9 sm:bottom-auto sm:top-9 left-9 bg-white/95 backdrop-blur-md rounded-2xl px-4 py-2 shadow-lg border border-slate-100">
-                <p className="text-[10px] uppercase tracking-widest text-slate-400 font-bold">
+                <p className="text-[11px] uppercase tracking-widest text-slate-600 font-bold">
                   Experience
                 </p>
                 <p className="text-base sm:text-lg font-black bg-gradient-to-r from-[#1fa8e8] to-[#6dbb45] bg-clip-text text-transparent">
@@ -95,7 +99,7 @@ export default function HomeHero() {
 
             {/* Doctor Details */}
             <div className="px-6 pb-6 text-center">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#1fa8e8] text-xs font-bold uppercase tracking-wider mb-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider mb-4">
                 <ShieldCheck className="w-4 h-4" />
                 Best Pulmonologist in Delhi
               </div>
@@ -104,7 +108,7 @@ export default function HomeHero() {
                 Dr. Manish Aggarwal
               </h2>
 
-              <p className="mt-2 text-[#1fa8e8] font-bold text-xs uppercase tracking-wider">
+              <p className="mt-2 text-[#0a6aa6] font-bold text-xs uppercase tracking-wider">
                 Principal Director, Chest Disease & 
                 <br />
                 Interventional Pulmonology
@@ -113,7 +117,7 @@ export default function HomeHero() {
               <div className="mt-4 text-center">
                 <a
                   href="/about"
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-slate-800 hover:text-[#1fa8e8] transition-all duration-300 group"
+                  className="inline-flex items-center gap-1 text-sm font-semibold text-slate-800 hover:text-[#0a6aa6] transition-all duration-300 group"
                 >
                   Know More
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />

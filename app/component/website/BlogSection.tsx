@@ -30,7 +30,7 @@ function BlogCard({ image, date, tag, title, desc, href }: BlogCardProps) {
           )}
           {/* First tag */}
           {tag && (
-            <span className="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl bg-white/90 backdrop-blur-sm text-[9px] font-black text-[#0c7dc2] uppercase tracking-wider shadow-sm">
+            <span className="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl bg-white/90 backdrop-blur-sm text-[11px] font-black text-[#0a6aa6] uppercase tracking-wider shadow-sm">
               {tag}
             </span>
           )}
@@ -46,7 +46,7 @@ function BlogCard({ image, date, tag, title, desc, href }: BlogCardProps) {
           </h4>
 
           {/* Metadata Row matching the design exactly */}
-          <div className="flex items-center gap-4 text-xs font-semibold text-slate-400">
+          <div className="flex items-center gap-4 text-xs font-semibold text-slate-500">
             <span className="flex items-center gap-1.5 hover:text-[#1fa8e8] transition-colors">
               <Calendar className="w-3.5 h-3.5 text-[#1fa8e8]" />
               {date}
@@ -113,7 +113,7 @@ export default function BlogSection() {
           {/* ================= RIGHT SIDE: SECTION TEXT DETAILS (4 Columns) ================= */}
           <div className="lg:col-span-4 space-y-6 text-center lg:text-left order-1 lg:order-2">
             {/* Tagline Indicator Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0c7dc2] text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1fa8e8]/10 text-[#0a6aa6] text-xs font-bold uppercase tracking-wider">
               <BookOpen className="w-3.5 h-3.5" /> Knowledge Hub
             </div>
 
@@ -130,7 +130,7 @@ export default function BlogSection() {
                 diagnostic parameters curated by Dr. Manish Aggarwal's expert
                 clinical team.
               </p>
-              <p className="text-slate-400 text-xs sm:text-sm leading-relaxed font-medium">
+              <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-medium">
                 Our medical articles are structured to give patients practical
                 guidance on managing respiratory illnesses and improving sleep
                 diagnostics and breathing rehabilitation.
