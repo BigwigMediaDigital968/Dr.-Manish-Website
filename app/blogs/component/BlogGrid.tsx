@@ -345,7 +345,7 @@ export default function BlogGrid({
                   </div>
 
                   {/* Mid: Bound Image Frame */}
-                  <div className="relative h-64 overflow-hidden bg-slate-100 border border-slate-100">
+                  <div className="relative aspect-video overflow-hidden bg-slate-100 border border-slate-100">
                     {post.featuredImage?.url && (
                       <img
                         src={post.featuredImage.url}
