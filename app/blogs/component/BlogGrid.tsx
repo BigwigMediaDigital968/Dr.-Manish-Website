@@ -261,21 +261,19 @@ export default function BlogGrid({
           <div className="flex items-center gap-1.5 bg-slate-100/90 backdrop-blur-sm p-1.5 rounded-2xl border border-slate-200/40 shadow-inner">
             <button
               onClick={() => setNavMode("paginated")}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                navMode === "paginated"
+              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${navMode === "paginated"
                   ? "bg-white text-[#1fa8e8] shadow-md shadow-sky-500/5 scale-[1.02]"
                   : "text-slate-500 hover:text-slate-900"
-              }`}
+                }`}
             >
               <Grid className="w-4 h-4" /> Paginated Grid
             </button>
             <button
               onClick={() => setNavMode("infinite")}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                navMode === "infinite"
+              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${navMode === "infinite"
                   ? "bg-white text-[#1fa8e8] shadow-md shadow-sky-500/5 scale-[1.02]"
                   : "text-slate-500 hover:text-slate-900"
-              }`}
+                }`}
             >
               <InfinityIcon className="w-4 h-4" /> Virtual Infinite Scroll
             </button>
@@ -293,11 +291,10 @@ export default function BlogGrid({
               <button
                 key={cat}
                 onClick={() => setActiveTag(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  activeTag === cat
+                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${activeTag === cat
                     ? "bg-gradient-to-r from-[#1fa8e8] to-[#0c7dc2] text-white shadow-md shadow-sky-400/20"
                     : "bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200/50"
-                }`}
+                  }`}
               >
                 {cat}
               </button>
@@ -326,59 +323,69 @@ export default function BlogGrid({
       <div className="max-w-7xl mx-auto px-4 md:px-8 mt-4">
         {posts.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-            {posts.map((post, idx) => (
-              <div
-                key={post._id}
-                className="animate-blog-card bg-white transition-all duration-300 flex flex-col justify-between"
-                style={{ animationDelay: `${(idx % 6) * 100}ms` }}
-              >
-                {/* Visual content blocks structured perfectly matching image_a8743a.jpg design */}
-                <div className="space-y-4">
-                  {/* Top: Metadata & Post Title Block (Capitalized thin header) */}
-                  <div className="space-y-1.5 text-left">
-                    <span className="text-[10px] md:text-xs font-medium text-slate-400 tracking-widest uppercase block font-mono">
-                      {formatDate(post.publishedAt || post.createdAt)}
-                    </span>
-                    <h3 className="text-base sm:text-lg font-black text-slate-900 tracking-tight leading-snug line-clamp-2 uppercase">
-                      {post.title}
-                    </h3>
-                  </div>
+            {posts.map((post, idx) => {
+              const postHref = `/blogs/${post.slug}`;
 
-                  {/* Mid: Bound Image Frame */}
-                  <div className="relative aspect-video overflow-hidden bg-slate-100 border border-slate-100">
-                    {post.featuredImage?.url && (
-                      <img
-                        src={post.featuredImage.url}
-                        alt={post.featuredImage.alt || post.title}
-                        className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                        loading="lazy"
-                      />
-                    )}
+              return (
+                <article
+                  key={post._id}
+                  className="group animate-blog-card flex flex-col justify-between bg-white transition-all duration-300"
+                  style={{ animationDelay: `${(idx % 6) * 100}ms` }}
+                >
+                  <div className="space-y-4">
+                    {/* Top: Metadata & Clickable Post Title */}
+                    <div className="space-y-1.5 text-left">
+                      <span className="block font-mono text-[10px] font-medium uppercase tracking-widest text-slate-400 md:text-xs">
+                        {formatDate(post.publishedAt || post.createdAt)}
+                      </span>
+                      <h3 className="line-clamp-2 text-base font-black uppercase leading-snug tracking-tight text-slate-900 transition-colors group-hover:text-[#0c7dc2] sm:text-lg">
+                        <Link
+                          href={postHref}
+                          onClick={() => onPostSelect?.(post)}
+                          className="focus:outline-none focus-visible:underline"
+                        >
+                          {post.title}
+                        </Link>
+                      </h3>
+                    </div>
 
-                    {/* Tag Overlay */}
-                    {(post.tags?.[0] || post.category) && (
-                    <span className="absolute top-3 left-3 px-3 py-1 bg-white/90 backdrop-blur-sm rounded-lg text-[9px] font-extrabold text-[#0c7dc2] uppercase tracking-wider shadow-sm">
-                      {post.tags?.[0] || post.category}
-                    </span>
-                    )}
-                  </div>
-
-                  {/* Action Link: Bordered Box Centered Button (Strict mapping of image_a8743a.jpg) */}
-                  <div className="pt-2">
+                    {/* Mid: Clickable Bound Image Frame */}
                     <Link
-                      href={`/blogs/${post.slug}`}
+                      href={postHref}
                       onClick={() => onPostSelect?.(post)}
-                      className="w-full py-3.5 border border-slate-200 hover:border-slate-400 hover:bg-slate-50/50 text-xs font-extrabold text-slate-600 hover:text-slate-900 tracking-widest uppercase text-center transition-all focus:outline-none flex items-center justify-center gap-1.5 cursor-pointer"
+                      aria-label={post.title}
+                      className="relative block aspect-video overflow-hidden border border-slate-100 bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1fa8e8]"
                     >
-                      Read More{" "}
-                      <ArrowRight className="w-3.5 h-3.5 text-[#1fa8e8]" />
-                    </Link>
-                  </div>
-                </div>
+                      {post.featuredImage?.url && (
+                        <img
+                          src={post.featuredImage.url}
+                          alt={post.featuredImage.alt || post.title}
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                          loading="lazy"
+                        />
+                      )}
 
-                {/* Bottom Row Footer (Strict mapping of SHARE & COMMENT segments in image_a8743a.jpg) */}
-              </div>
-            ))}
+                      {(post.tags?.[0] || post.category) && (
+                        <span className="absolute left-3 top-3 rounded-lg bg-white/90 px-3 py-1 text-[9px] font-extrabold uppercase tracking-wider text-[#0c7dc2] shadow-sm backdrop-blur-sm">
+                          {post.tags?.[0] || post.category}
+                        </span>
+                      )}
+                    </Link>
+
+                    {/* Action Link: Bordered Box Centered Button */}
+                    <div className="pt-2">
+                      <Link
+                        href={postHref}
+                        onClick={() => onPostSelect?.(post)}
+                        className="flex w-full cursor-pointer items-center justify-center gap-1.5 border border-slate-200 py-3.5 text-center text-xs font-extrabold uppercase tracking-widest text-slate-600 transition-all hover:border-slate-400 hover:bg-slate-50/50 hover:text-slate-900 focus:outline-none"
+                      >
+                        Read More <ArrowRight className="h-3.5 w-3.5 text-[#1fa8e8]" />
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         ) : (
           /* Empty / Loader Grid Callback */
@@ -436,11 +443,10 @@ export default function BlogGrid({
             <button
               onClick={() => handlePageChange(currentPage - 1)}
               disabled={currentPage === 1 || isLoading}
-              className={`p-3 rounded-xl border transition-all cursor-pointer ${
-                currentPage === 1
+              className={`p-3 rounded-xl border transition-all cursor-pointer ${currentPage === 1
                   ? "border-slate-100 text-slate-300 cursor-not-allowed bg-slate-50/50"
                   : "border-slate-200 hover:border-slate-300 bg-white text-slate-700 hover:text-[#1fa8e8] active:scale-95 shadow-sm"
-              }`}
+                }`}
               aria-label="Go to previous page"
             >
               <ChevronLeft className="w-4.5 h-4.5" />
@@ -454,11 +460,10 @@ export default function BlogGrid({
                   key={pageNum}
                   onClick={() => handlePageChange(pageNum)}
                   disabled={isLoading}
-                  className={`w-10 h-10 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                    isSelected
+                  className={`w-10 h-10 rounded-xl text-xs font-bold transition-all cursor-pointer ${isSelected
                       ? "bg-gradient-to-r from-[#1fa8e8] to-[#0c7dc2] text-white shadow-md shadow-sky-400/10 scale-105"
                       : "bg-white border border-slate-200 text-slate-600 hover:border-slate-300 hover:text-slate-900"
-                  }`}
+                    }`}
                 >
                   {pageNum}
                 </button>
@@ -468,11 +473,10 @@ export default function BlogGrid({
             <button
               onClick={() => handlePageChange(currentPage + 1)}
               disabled={currentPage === totalPages || isLoading}
-              className={`p-3 rounded-xl border transition-all cursor-pointer ${
-                currentPage === totalPages
+              className={`p-3 rounded-xl border transition-all cursor-pointer ${currentPage === totalPages
                   ? "border-slate-100 text-slate-300 cursor-not-allowed bg-slate-50/50"
                   : "border-slate-200 hover:border-slate-300 bg-white text-slate-700 hover:text-[#1fa8e8] active:scale-95 shadow-sm"
-              }`}
+                }`}
               aria-label="Go to next page"
             >
               <ChevronRight className="w-4.5 h-4.5" />
